@@ -38,4 +38,3 @@ The relationship between **Page Level Progress's** properties and the way they a
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
