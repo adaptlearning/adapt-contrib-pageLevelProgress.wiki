@@ -1,4 +1,4 @@
-#adapt-contrib-pageLevelProgress  
+#Page Level Progress  
 
 **Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
