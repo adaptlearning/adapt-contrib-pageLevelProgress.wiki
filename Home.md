@@ -6,6 +6,8 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/plp05.png" alt="Progress bar on menu item showing percentage of components completed" align="right">  This extension displays the learner's progress through a page via a progress bar displayed in the top navigation bar. Progress is calculated as the percentage of child components that have been completed. Clicking on the progress bar opens the drawer to reveal completion status of individual components. Page progress may also be displayed on menu items representing the page.
 
+Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki/Usage-and-Tips).  
+
 ##Installation
 
 As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Page Level Progress** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
@@ -29,9 +31,6 @@ The relationship between **Page Level Progress's** properties and the way they a
 **Is Optional** (`_isOptional`): This `true`/`false` switch is available on individual menus, pages, articles, blocks, and components. If set on an element that has "child" elements (e.g., blocks that contain components), all the "children" will inherit the setting from their parent element. **Is Optional** is a property that is utilized by several extensions. To **Page Level Progress** it signifies that the course element does not need to be included when calculating the percent of components that have been completed. Because this property is read by other extensions, the choices made for **Page Level Progress** will affect **Spoor**. [Provide an example of how these interact.]
 
 <div float align=right><a href="#top">Back to Top</a></div>
-
-## Usage
-- Brian in conversation with Helen says that progress bars on menus is unaffected by components that have disabled PLP.
 
 ##Limitations
  
