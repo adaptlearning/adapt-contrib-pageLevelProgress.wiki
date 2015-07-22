@@ -25,6 +25,8 @@
   * [Multiple Choice Question](https://github.com/adaptlearning/adapt-contrib-mcq)  
   * [Narrative](https://github.com/adaptlearning/adapt-contrib-narrative)    
   * [Page Level Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress)  
+    * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki)  
+    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki/Usage-and-Tips)
   * [Resources](https://github.com/adaptlearning/adapt-contrib-resources)  
   * [Slider](https://github.com/adaptlearning/adapt-contrib-slider)  
   * [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor)    
