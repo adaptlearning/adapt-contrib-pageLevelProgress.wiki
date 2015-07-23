@@ -1,7 +1,6 @@
 ##Usage  
 To Do: Add Bullets describing situations **Page Level Progress** is good at addressing. 
-- Learner can quickly jump to a section on the page by clicking the Page Level Progress item title.
-- 
+* Learner can quickly jump to a section on the page by clicking the Page Level Progress item title.
 
 ###Layouts
 Single or spanned (full width).
