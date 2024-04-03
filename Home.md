@@ -1,4 +1,4 @@
-#Page Level Progress  
+# Page Level Progress  
 
 **Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -8,7 +8,7 @@
 
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki/Usage-and-Tips)  
 
-##Installation
+## Installation
 
 As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Page Level Progress** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -20,7 +20,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-##Settings  
+## Settings  
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the [**Page Level Progress** source code](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress). Finally, an explanation is provided to help the course author better utilize the property.
 
@@ -30,14 +30,13 @@ The relationship between **Page Level Progress's** properties and the way they a
 
 **Is Optional** (`_isOptional`): This `true`/`false` switch is available on individual menus, pages, articles, blocks, and components. If set on an element that has "child" elements (e.g., blocks that contain components), all the "children" will inherit the setting from their parent element. **Is Optional** is a property that is utilized by several extensions. To **Page Level Progress** it signifies that the course element does not need to be included when calculating the percent of components that have been completed. Because this property is read by other extensions, the choices made for **Page Level Progress** will affect **Spoor**. [Provide an example of how these interact.]
 
-##Limitations
+## Limitations
  
 No known limitations. 
 
-
 ***
 
-### *QUESTION:** 
+### QUESTION
 In the setting dialog below (found on the Page level settings in the authoring tool), the following text appears to need clarification: 
 
 >Show page completion: []
@@ -46,4 +45,3 @@ Controls whether the progress calculations for this page are based on all compon
 Please reword so it's clearer what clicking the box DOES -- does TRUE mean it will calculate completion for all components or just selected ones? 
 
 <div float align=right><a href="#top">Back to Top</a></div>
-
