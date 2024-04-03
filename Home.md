@@ -33,15 +33,3 @@ The relationship between **Page Level Progress's** properties and the way they a
 ## Limitations
  
 No known limitations. 
-
-***
-
-### QUESTION
-In the setting dialog below (found on the Page level settings in the authoring tool), the following text appears to need clarification: 
-
->Show page completion: []
-Controls whether the progress calculations for this page are based on all components - or only those that are set to be displayed in Page Level Progress.
-
-Please reword so it's clearer what clicking the box DOES -- does TRUE mean it will calculate completion for all components or just selected ones? 
-
-<div float align=right><a href="#top">Back to Top</a></div>
